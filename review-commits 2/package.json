@@ -1,0 +1,23 @@
+{
+  "name": "review-commits",
+  "version": "1.0.0",
+  "description": "Review git commit messages using AI (OpenRouter)",
+  "type": "module",
+  "main": "bin/review-commits.js",
+  "bin": {
+    "review-commits": "./bin/review-commits.js"
+  },
+  "scripts": {
+    "start": "node bin/review-commits.js",
+    "test": "node --test"
+  },
+  "keywords": ["git", "commit", "review", "ai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "ora": "^9.4.1",
+    "simple-git": "^3.36.0"
+  }
+}
